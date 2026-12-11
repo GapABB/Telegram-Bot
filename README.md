@@ -22,6 +22,8 @@
 /color — случайный цвет
 /json <текст> — форматировать JSON
 ```
-
 # 🎇 Как импортовать? 
 *Бот использует Telegram Serveless поэтому вставьте в настройках BotFather этот в вкладке "message" и он заработает.*
+
+
+<img width="640" height="640" alt="1000933751" src="https://github.com/user-attachments/assets/590765f2-d715-44d7-8b30-9ccf363721ae" />
